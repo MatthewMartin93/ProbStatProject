@@ -1,0 +1,5 @@
+point_share_group,players,mean_goals_per_season,mean_assists_per_season,mean_plus_minus_per_season,mean_points_per_season
+Under 2,1435,0.493,0.778,-0.815,1.271
+2 to under 12,585,2.580,3.976,-1.526,6.557
+12 and above,1101,8.665,14.740,0.429,23.405
+All players,3121,3.767,6.303,-0.509,10.070

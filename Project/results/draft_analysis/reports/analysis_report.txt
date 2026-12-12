@@ -1,0 +1,31 @@
+NHL draft pick career-statistics comparison
+=====================================
+Draft picks analyzed: 3,121 (draft years 1980-2010)
+Goalie records excluded: 1,217
+Skaters with no NHL games excluded: 6,277
+High-performance threshold: point shares >= 58.00 (top decile across all included picks)
+This is a relative statistical benchmark, not a formal superstar label.
+First round is defined using NHL team counts for each draft year, not distinct pick owners.
+The expansion-adjusted first-round cutoff ranged from 21 to 30 teams.
+
+Career statistics by career point-share group:
+  Under 2: 1,435 players; mean goals 4.439; mean assists 6.883; mean plus/minus -7.155
+  2 to under 12: 585 players; mean goals 28.585; mean assists 43.465; mean plus/minus -18.092
+  12 and above: 1,101 players; mean goals 146.292; mean assists 248.977; mean plus/minus 10.140
+  All players: 3,121 players; mean goals 59.006; mean assists 99.144; mean plus/minus -3.104
+Top-decile performance by draft round:
+  First round: 686 players; 24.2% high-performance
+  Later rounds: 2,435 players; 6.0% high-performance
+
+Adjusted first-round odds ratio (logistic regression): 1.788
+Logistic model in-sample ROC AUC: 0.731
+Multiple linear model in-sample R-squared: 0.089
+
+Simple linear-model R-squared by numeric predictor:
+  overall_pick: 0.065
+  age: 0.007
+  year: 0.000
+  pick_priority: 0.069
+
+Point shares summarize career contribution; they are not adjusted for position or career length.
+Drafts after 2010 are excluded because those players have not had comparable time to build career totals.

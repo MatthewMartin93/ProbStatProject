@@ -1,0 +1,225 @@
+predicted_rank,overall_pick,rank_change_vs_source,player,drafted_by,position,league,games_played,goals,assists,points,points_per_game,model_score,predicted_career_point_shares,stats_status
+1,1,0,Gavin McKenna,Toronto Maple Leafs,F,NCAA,35.000,15.000,36.000,51.000,1.457,1.000,27.434,Plus/minus unavailable from retrieved source
+2,2,0,Ivar Stenberg,San Jose Sharks,F,SHL,43.000,11.000,22.000,33.000,0.767,0.998,27.329,Plus/minus unavailable from retrieved source
+3,10,7,Wyatt Cullen,Nashville Predators,F,NTDP,40.000,16.000,29.000,45.000,1.125,0.986,26.483,Plus/minus unavailable from retrieved source
+4,19,15,Elton Hermansson,Los Angeles Kings,F,HockeyAllsv...,38.000,11.000,10.000,21.000,0.553,0.972,25.531,Plus/minus unavailable from retrieved source
+5,15,10,Nikita Klepov,Anaheim Ducks,F,OHL,67.000,37.000,60.000,97.000,1.448,0.964,25.954,Scoring totals matched across sources; plus/minus verified
+6,5,-1,Alberts Smits,New York Rangers,D,Liiga,38.000,6.000,7.000,13.000,0.342,0.957,27.011,Plus/minus unavailable from retrieved source
+7,3,-4,Caleb Malhotra,Vancouver Canucks,F,OHL,67.000,29.000,55.000,84.000,1.254,0.946,27.223,Scoring totals matched across sources; plus/minus verified
+8,25,17,Jonas Lagerberg Hoen,Ottawa Senators,F,U20 Nationell,9.000,9.000,7.000,16.000,1.778,0.942,24.896,Plus/minus unavailable from retrieved source
+9,40,31,Simas Ignatavicius,Florida Panthers,F,NL,52.000,7.000,6.000,13.000,0.250,0.939,23.310,Plus/minus unavailable from retrieved source
+10,22,12,Liam Ruck,Pittsburgh Penguins,F,WHL,68.000,45.000,59.000,104.000,1.529,0.936,25.213,Scoring totals matched across sources; plus/minus verified
+11,44,33,Nikita Shcherbakov,New Jersey Devils,D,VHL,35.000,4.000,6.000,10.000,0.286,0.933,22.887,Plus/minus unavailable from retrieved source
+12,54,42,Tomas Galvas,Pittsburgh Penguins,D,Czechia,32.000,8.000,16.000,24.000,0.750,0.918,21.829,Plus/minus unavailable from retrieved source
+13,23,10,J.P. Hurlbert,Detroit Red Wings,F,WHL,68.000,42.000,55.000,97.000,1.426,0.914,25.108,Scoring totals matched across sources; plus/minus verified
+14,61,47,Wiggo Sörensson,Carolina Hurricanes,F,Division 2,29.000,20.000,18.000,38.000,1.310,0.907,21.089,Plus/minus unavailable from retrieved source
+15,12,-3,Alexander Command,New Jersey Devils,F,U20 Nationell,30.000,17.000,27.000,44.000,1.467,0.904,26.271,Plus/minus unavailable from retrieved source
+16,35,19,Ryan Roobroeck,Chicago Blackhawks,F,OHL,49.000,30.000,28.000,58.000,1.184,0.900,23.839,Scoring totals matched across sources; plus/minus verified
+17,4,-13,Daxon Rudolph,Buffalo Sabres,D,WHL,68.000,28.000,50.000,78.000,1.147,0.899,27.117,Scoring totals matched across sources; plus/minus verified
+18,28,10,Marcus Nordmark,Anaheim Ducks,F,U20 Nationell,25.000,14.000,24.000,38.000,1.520,0.893,24.579,Plus/minus unavailable from retrieved source
+19,43,24,Yegor Shilov,Colorado Avalanche,F,QMJHL,63.000,32.000,50.000,82.000,1.302,0.893,22.993,Scoring totals matched across sources; plus/minus verified
+20,24,4,Adam Novotný,Vancouver Canucks,F,OHL,58.000,34.000,31.000,65.000,1.121,0.884,25.002,Scoring totals matched across sources; plus/minus verified
+21,8,-13,Viggo Björck,Winnipeg Jets,F,SHL,42.000,6.000,9.000,15.000,0.357,0.879,26.694,Plus/minus unavailable from retrieved source
+22,7,-15,Chase Reid,Seattle Kraken,D,OHL,45.000,18.000,30.000,48.000,1.067,0.878,26.800,Scoring totals matched across sources; plus/minus verified
+23,6,-17,Carson Carels,Calgary Flames,D,WHL,58.000,20.000,53.000,73.000,1.259,0.877,26.906,Scoring totals matched across sources; plus/minus verified
+24,81,57,Tomas Chrenko,New York Rangers,F,Slovakia,44.000,9.000,22.000,31.000,0.705,0.876,18.974,Plus/minus unavailable from retrieved source
+25,55,30,Alan Shaikhlislamov,Calgary Flames,F,MHL,31.000,18.000,17.000,35.000,1.129,0.868,21.723,Plus/minus unavailable from retrieved source
+26,17,-9,Ethan Belchetz,Utah Mammoth,F,OHL,57.000,34.000,25.000,59.000,1.035,0.865,25.742,Scoring totals matched across sources; plus/minus verified
+27,39,12,Markus Ruck,Pittsburgh Penguins,F,WHL,68.000,21.000,87.000,108.000,1.588,0.864,23.416,Scoring totals matched across sources; plus/minus verified
+28,37,9,Matias Vanhanen,New Jersey Devils,F,WHL,62.000,21.000,66.000,87.000,1.403,0.839,23.627,Scoring totals matched across sources; plus/minus verified
+29,41,12,Niklas Aaram-Olsen,Vancouver Canucks,F,U20 Nationell,29.000,20.000,20.000,40.000,1.379,0.838,23.204,Plus/minus unavailable from retrieved source
+30,31,1,Tommy Bleyl,Nashville Predators,D,QMJHL,63.000,13.000,68.000,81.000,1.286,0.831,24.262,Scoring totals matched across sources; plus/minus verified
+31,18,-13,Oliver Suvanto,Washington Capitals,F,Liiga,48.000,2.000,9.000,11.000,0.229,0.827,25.637,Plus/minus unavailable from retrieved source
+32,72,40,Adam Nemec,Ottawa Senators,F,OHL,31.000,14.000,21.000,35.000,1.129,0.820,19.925,Scoring totals matched across sources; plus/minus verified
+33,21,-12,Ryan Lin,San Jose Sharks,D,WHL,53.000,14.000,43.000,57.000,1.075,0.809,25.319,Scoring totals matched across sources; plus/minus verified
+34,9,-25,Keaton Verhoeff,San Jose Sharks,D,NCAA,36.000,6.000,14.000,20.000,0.556,0.809,26.588,Plus/minus unavailable from retrieved source
+35,52,17,Oleg Kulebyakin,Tampa Bay Lightning,F,QMJHL,64.000,29.000,44.000,73.000,1.141,0.804,22.041,Scoring totals matched across sources; plus/minus verified
+36,80,44,Blake Zielinski,Los Angeles Kings,F,USHL,53.000,25.000,30.000,55.000,1.038,0.800,19.079,Plus/minus unavailable from retrieved source
+37,121,84,Evan Jardine,Columbus Blue Jackets,F,USHL,53.000,27.000,34.000,61.000,1.151,0.800,14.743,Plus/minus unavailable from retrieved source
+38,100,62,Egor Barabanov,Calgary Flames,F,OHL,68.000,28.000,63.000,91.000,1.338,0.799,16.964,Scoring totals matched across sources; plus/minus verified
+39,131,92,Finn Kearns,Seattle Kraken,D,U18 AAA,53.000,17.000,23.000,40.000,0.755,0.798,13.685,Plus/minus unavailable from retrieved source
+40,47,7,Victor Plante,Detroit Red Wings,F,NTDP,57.000,21.000,27.000,48.000,0.842,0.791,22.569,Plus/minus unavailable from retrieved source
+41,30,-11,Jack Hextall,Calgary Flames,F,USHL,59.000,20.000,38.000,58.000,0.983,0.790,24.367,Plus/minus unavailable from retrieved source
+42,16,-26,Maddox Dagenais,St. Louis Blues,F,QMJHL,62.000,30.000,32.000,62.000,1.000,0.787,25.848,Scoring totals matched across sources; plus/minus verified
+43,96,53,Adam Valentini,Utah Mammoth,F,NCAA,40.000,11.000,16.000,27.000,0.675,0.787,17.387,Plus/minus unavailable from retrieved source
+44,20,-24,Ilia Morozov,Buffalo Sabres,F,NCAA,36.000,8.000,12.000,20.000,0.556,0.786,25.425,Plus/minus unavailable from retrieved source
+45,86,41,Pierce Mbuyi,Pittsburgh Penguins,F,OHL,68.000,32.000,43.000,75.000,1.103,0.781,18.445,Scoring totals matched across sources; plus/minus verified
+46,119,73,Lavr Gashilov,New Jersey Devils,F,MHL,51.000,16.000,53.000,69.000,1.353,0.776,14.955,Plus/minus unavailable from retrieved source
+47,36,-11,Chase Harrington,Calgary Flames,F,WHL,61.000,28.000,29.000,57.000,0.934,0.774,23.733,Scoring totals matched across sources; plus/minus verified
+48,50,2,Mathis Preston,Anaheim Ducks,F,WHL,46.000,18.000,26.000,44.000,0.957,0.771,22.252,Full league-season totals from JuniorPuck; may combine traded teams
+49,105,56,Mikey Berchild,Carolina Hurricanes,F,NTDP,58.000,23.000,30.000,53.000,0.914,0.770,16.435,Plus/minus unavailable from retrieved source
+50,118,68,Justin Graf,Nashville Predators,F,USHL,52.000,23.000,32.000,55.000,1.058,0.769,15.060,Plus/minus unavailable from retrieved source
+51,33,-18,Brooks Rogowski,Vancouver Canucks,F,OHL,46.000,15.000,27.000,42.000,0.913,0.763,24.050,Scoring totals matched across sources; plus/minus verified
+52,157,105,Jacob Vandeven,Boston Bruins,D,GOJHL,47.000,13.000,19.000,32.000,0.681,0.758,10.936,Plus/minus unavailable from retrieved source
+53,69,16,Ethan MacKenzie,Toronto Maple Leafs,D,WHL,59.000,22.000,36.000,58.000,0.983,0.752,20.243,Scoring totals matched across sources; plus/minus verified
+54,34,-20,Xavier Villeneuve,Chicago Blackhawks,D,QMJHL,37.000,6.000,32.000,38.000,1.027,0.745,23.944,Scoring totals matched across sources; plus/minus verified
+55,46,-9,Liam Lefebvre,Los Angeles Kings,F,QMJHL,59.000,32.000,27.000,59.000,1.000,0.741,22.675,Full league-season totals from JuniorPuck; may combine traded teams
+56,45,-11,Jayden Kurtz,Anaheim Ducks,D,USHS-MN,26.000,13.000,25.000,38.000,1.462,0.739,22.781,Plus/minus unavailable from retrieved source
+57,38,-19,Casey Mutryn,Seattle Kraken,F,NTDP,62.000,18.000,28.000,46.000,0.742,0.736,23.521,Plus/minus unavailable from retrieved source
+58,88,30,Nils Bartholdsson,Boston Bruins,F,U20 Nationell,32.000,23.000,19.000,42.000,1.312,0.731,18.233,Plus/minus unavailable from retrieved source
+59,26,-33,Gleb Pugachyov,Montréal Canadiens,F,MHL,33.000,10.000,14.000,24.000,0.727,0.727,24.790,Plus/minus unavailable from retrieved source
+60,32,-28,Jaxon Cover,Ottawa Senators,F,OHL,67.000,20.000,32.000,52.000,0.776,0.723,24.156,Scoring totals matched across sources; plus/minus verified
+61,92,31,Ben Wilmott,Vegas Golden Knights,F,OHL,66.000,27.000,39.000,66.000,1.000,0.719,17.810,Full league-season totals from JuniorPuck; may combine traded teams
+62,104,42,Matvei Kotkov,Boston Bruins,F,MHL,36.000,14.000,17.000,31.000,0.861,0.710,16.541,Plus/minus unavailable from retrieved source
+63,193,130,Ivan Patrikhayev,New York Rangers,D,KHL,66.000,3.000,10.000,13.000,0.197,0.702,7.128,Plus/minus unavailable from retrieved source
+64,116,52,Zach Wooten,Winnipeg Jets,F,USHL,61.000,35.000,27.000,62.000,1.016,0.701,15.272,Plus/minus unavailable from retrieved source
+65,48,-17,Ryder Cali,Florida Panthers,F,OHL,47.000,16.000,20.000,36.000,0.766,0.700,22.464,Scoring totals matched across sources; plus/minus verified
+66,74,8,Beckett Hamilton,Colorado Avalanche,F,WHL,67.000,24.000,38.000,62.000,0.925,0.696,19.714,Scoring totals matched across sources; plus/minus verified
+67,185,118,Jonas Woo,Columbus Blue Jackets,D,WHL,56.000,29.000,57.000,86.000,1.536,0.689,7.974,Scoring totals matched across sources; plus/minus verified
+68,152,84,Teddy Lechner,Colorado Avalanche,D,USHS-MN,23.000,7.000,31.000,38.000,1.652,0.683,11.464,Plus/minus unavailable from retrieved source
+69,14,-55,Oscar Hemming,Columbus Blue Jackets,F,NCAA,19.000,1.000,7.000,8.000,0.421,0.683,26.060,Plus/minus unavailable from retrieved source
+70,206,136,Filip Novák,Columbus Blue Jackets,F,Czechia U20,28.000,11.000,24.000,35.000,1.250,0.682,5.753,Plus/minus unavailable from retrieved source
+71,101,30,Tyus Sparks,Washington Capitals,F,WHL,69.000,28.000,37.000,65.000,0.942,0.682,16.858,Full league-season totals from JuniorPuck; may combine traded teams
+72,90,18,Tomas Kralovic,Tampa Bay Lightning,D,Slovakia,52.000,6.000,25.000,31.000,0.596,0.679,18.022,Plus/minus unavailable from retrieved source
+73,171,98,Lars Steiner,St. Louis Blues,F,QMJHL,44.000,30.000,25.000,55.000,1.250,0.678,9.455,Scoring totals matched across sources; plus/minus verified
+74,177,103,Alex Kostov,Los Angeles Kings,F,OHL,47.000,24.000,31.000,55.000,1.170,0.667,8.820,Scoring totals matched across sources; plus/minus verified
+75,219,144,Mikhail Cherepanov,Dallas Stars,D,NAHL,56.000,5.000,26.000,31.000,0.554,0.662,4.378,Plus/minus unavailable from retrieved source
+76,103,27,Thomas Vandenberg,Los Angeles Kings,F,OHL,59.000,25.000,25.000,50.000,0.847,0.661,16.647,Scoring totals matched across sources; plus/minus verified
+77,87,10,Oscar Holmertz,Ottawa Senators,F,U20 Nationell,34.000,13.000,23.000,36.000,1.059,0.660,18.339,Plus/minus unavailable from retrieved source
+78,207,129,Noel Pakarinen,Vegas Golden Knights,F,U20 SM-sarja,31.000,13.000,17.000,30.000,0.968,0.655,5.648,Plus/minus unavailable from retrieved source
+79,11,-68,Tynan Lawrence,St. Louis Blues,F,NCAA,18.000,2.000,5.000,7.000,0.389,0.654,26.377,Plus/minus unavailable from retrieved source
+80,51,-29,William Håkansson,Carolina Hurricanes,D,SHL,22.000,0.000,2.000,2.000,0.091,0.653,22.146,Plus/minus unavailable from retrieved source
+81,202,121,Charlie Puglisi,Nashville Predators,F,USHS-Prep,35.000,26.000,50.000,76.000,2.171,0.651,6.176,Plus/minus unavailable from retrieved source
+82,68,-14,Zach Lansard,Carolina Hurricanes,F,WHL,68.000,24.000,32.000,56.000,0.824,0.650,20.348,Scoring totals matched across sources; plus/minus verified
+83,136,53,KJ Sauer,Philadelphia Flyers,F,USHL,5.000,2.000,3.000,5.000,1.000,0.642,13.157,Plus/minus unavailable from retrieved source
+84,66,-18,Samu Alalauri,Chicago Blackhawks,D,U20 SM-sarja,40.000,6.000,19.000,25.000,0.625,0.634,20.560,Plus/minus unavailable from retrieved source
+85,128,43,Axel Elofsson,Colorado Avalanche,D,U20 Nationell,32.000,9.000,32.000,41.000,1.281,0.624,14.003,Plus/minus unavailable from retrieved source
+86,129,43,Connor Davis,Vancouver Canucks,F,USHL,59.000,26.000,29.000,55.000,0.932,0.623,13.897,Plus/minus unavailable from retrieved source
+87,84,-3,Malcom Gästrin,Edmonton Oilers,F,U20 Nationell,24.000,9.000,16.000,25.000,1.042,0.620,18.656,Plus/minus unavailable from retrieved source
+88,176,88,Lucian Bernat,Vancouver Canucks,F,U20 SM-sarja,37.000,15.000,16.000,31.000,0.838,0.618,8.926,Plus/minus unavailable from retrieved source
+89,91,2,Louis-Felix Bourque,Ottawa Senators,F,QMJHL,54.000,24.000,25.000,49.000,0.907,0.611,17.916,Scoring totals matched across sources; plus/minus verified
+90,145,55,Vertti Svensk,Los Angeles Kings,D,U20 SM-sarja,33.000,3.000,28.000,31.000,0.939,0.602,12.205,Plus/minus unavailable from retrieved source
+91,97,6,Yaroslav Bryzgalov,Vancouver Canucks,F,WHL,64.000,13.000,42.000,55.000,0.859,0.597,17.281,Scoring totals matched across sources; plus/minus verified
+92,29,-63,Juho Piiparinen,Vegas Golden Knights,D,Liiga,29.000,0.000,3.000,3.000,0.103,0.590,24.473,Plus/minus unavailable from retrieved source
+93,155,62,Ryan Brown,Dallas Stars,F,OHL,67.000,22.000,41.000,63.000,0.940,0.589,11.147,Full league-season totals from JuniorPuck; may combine traded teams
+94,64,-30,Ben Macbeath,New York Rangers,D,WHL,67.000,7.000,44.000,51.000,0.761,0.581,20.772,Scoring totals matched across sources; plus/minus verified
+95,197,102,Jasper Kuhta,Dallas Stars,F,OHL,62.000,32.000,31.000,63.000,1.016,0.578,6.705,Scoring totals matched across sources; plus/minus verified
+96,204,108,William Tomko,Seattle Kraken,F,USHL,59.000,24.000,36.000,60.000,1.017,0.578,5.965,Plus/minus unavailable from retrieved source
+97,113,16,Jonah Sivertson,Vegas Golden Knights,F,WHL,66.000,24.000,29.000,53.000,0.803,0.575,15.589,Scoring totals matched across sources; plus/minus verified
+98,182,84,Anttoni Uronen,Columbus Blue Jackets,F,U20 SM-sarja,14.000,6.000,5.000,11.000,0.786,0.574,8.292,Plus/minus unavailable from retrieved source
+99,13,-86,Malte Gustafsson,New York Islanders,D,U20 Nationell,19.000,4.000,8.000,12.000,0.632,0.572,26.165,Plus/minus unavailable from retrieved source
+100,57,-43,Timofei Runtso,Montréal Canadiens,D,WHL,68.000,11.000,33.000,44.000,0.647,0.569,21.512,Scoring totals matched across sources; plus/minus verified
+101,195,94,Shawn Carrier,Colorado Avalanche,F,QMJHL,61.000,37.000,28.000,65.000,1.066,0.566,6.917,Scoring totals matched across sources; plus/minus verified
+102,108,6,Adam Levac,Detroit Red Wings,F,OHL,60.000,16.000,28.000,44.000,0.733,0.565,16.118,Scoring totals matched across sources; plus/minus verified
+103,122,19,Oscar Olsson,Boston Bruins,F,U20 Nationell,32.000,14.000,16.000,30.000,0.938,0.561,14.637,Plus/minus unavailable from retrieved source
+104,111,7,Parker Von Richter,Pittsburgh Penguins,D,OHL,66.000,12.000,37.000,49.000,0.742,0.560,15.801,Full league-season totals from JuniorPuck; may combine traded teams
+105,49,-56,Adam Goljer,Los Angeles Kings,D,Slovakia,43.000,4.000,7.000,11.000,0.256,0.559,22.358,Plus/minus unavailable from retrieved source
+106,94,-12,Alessandro Di Iorio,Columbus Blue Jackets,F,OHL,45.000,12.000,19.000,31.000,0.689,0.553,17.599,Scoring totals matched across sources; plus/minus verified
+107,59,-48,Jakub Vaněček,Dallas Stars,D,WHL,59.000,14.000,21.000,35.000,0.593,0.552,21.300,Scoring totals matched across sources; plus/minus verified
+108,196,88,Myles Brosnan,Detroit Red Wings,D,USHS-Prep,30.000,7.000,44.000,51.000,1.700,0.551,6.811,Plus/minus unavailable from retrieved source
+109,73,-36,Zac Olsen,Toronto Maple Leafs,F,WHL,57.000,18.000,16.000,34.000,0.596,0.546,19.820,Scoring totals matched across sources; plus/minus verified
+110,58,-52,Rudolfs Berzkalns,Edmonton Oilers,F,USHL,48.000,13.000,12.000,25.000,0.521,0.538,21.406,Plus/minus unavailable from retrieved source
+111,205,94,Bobby Cowan,New York Islanders,F,NCAA,39.000,5.000,19.000,24.000,0.615,0.535,5.859,Plus/minus unavailable from retrieved source
+112,76,-36,Måns Gudmundsson,Toronto Maple Leafs,D,U20 Nationell,35.000,1.000,24.000,25.000,0.714,0.533,19.502,Plus/minus unavailable from retrieved source
+113,158,45,Cooper Williams,Toronto Maple Leafs,F,WHL,66.000,23.000,34.000,57.000,0.864,0.533,10.830,Scoring totals matched across sources; plus/minus verified
+114,102,-12,Spencer Bowes,New York Rangers,F,OHL,67.000,23.000,19.000,42.000,0.627,0.532,16.753,Scoring totals matched across sources; plus/minus verified
+115,156,41,Domán Kristóf Szongoth,Buffalo Sabres,F,U20 SM-sarja,44.000,10.000,18.000,28.000,0.636,0.529,11.041,Plus/minus unavailable from retrieved source
+116,82,-34,Rian Chudzinski,Anaheim Ducks,F,QMJHL,54.000,21.000,17.000,38.000,0.704,0.528,18.868,Scoring totals matched across sources; plus/minus verified
+117,93,-24,Cooper Cleaves,Montréal Canadiens,D,NCAA,30.000,4.000,6.000,10.000,0.333,0.522,17.704,Plus/minus unavailable from retrieved source
+118,65,-53,Joe Iginla,Calgary Flames,F,WHL,59.000,15.000,16.000,31.000,0.525,0.514,20.666,Full league-season totals from JuniorPuck; may combine traded teams
+119,138,19,Philip Hemmyr,Nashville Predators,F,HockeyAllsv...,36.000,6.000,6.000,12.000,0.333,0.512,12.945,Plus/minus unavailable from retrieved source
+120,163,43,Darian Anderson,New York Rangers,F,OHL,60.000,20.000,25.000,45.000,0.750,0.503,10.301,Scoring totals matched across sources; plus/minus verified
+121,60,-61,Alexander Bilecki,Toronto Maple Leafs,D,OHL,66.000,9.000,20.000,29.000,0.439,0.502,21.195,Scoring totals matched across sources; plus/minus verified
+122,53,-69,Brek Liske,Philadelphia Flyers,D,WHL,52.000,7.000,17.000,24.000,0.462,0.502,21.935,Scoring totals matched across sources; plus/minus verified
+123,154,31,Cooper Soller,Tampa Bay Lightning,F,USHL,62.000,26.000,23.000,49.000,0.790,0.499,11.253,Plus/minus unavailable from retrieved source
+124,134,10,Morgan Anderberg,Tampa Bay Lightning,F,SHL,39.000,2.000,1.000,3.000,0.077,0.497,13.368,Plus/minus unavailable from retrieved source
+125,99,-26,Viktor Fyodorov,Seattle Kraken,F,MHL,18.000,3.000,7.000,10.000,0.556,0.490,17.070,Plus/minus unavailable from retrieved source
+126,173,47,Artyom Matyuk,New York Islanders,F,MHL,54.000,13.000,26.000,39.000,0.722,0.486,9.243,Plus/minus unavailable from retrieved source
+127,143,16,Beckham Edwards,Detroit Red Wings,F,OHL,64.000,19.000,26.000,45.000,0.703,0.485,12.416,Scoring totals matched across sources; plus/minus verified
+128,150,22,Carter Stevens,St. Louis Blues,F,OHL,53.000,20.000,16.000,36.000,0.679,0.476,11.676,Scoring totals matched across sources; plus/minus verified
+129,117,-12,Brayden Klimpke,Montréal Canadiens,D,WHL,68.000,4.000,43.000,47.000,0.691,0.473,15.166,Full league-season totals from JuniorPuck; may combine traded teams
+130,167,37,Landon Hafele,Winnipeg Jets,F,USHL,52.000,15.000,27.000,42.000,0.808,0.470,9.878,Plus/minus unavailable from retrieved source
+131,132,1,Simon Katolicky,Calgary Flames,F,U20 SM-sarja,29.000,6.000,11.000,17.000,0.586,0.467,13.580,Plus/minus unavailable from retrieved source
+132,75,-57,Luke Schairer,St. Louis Blues,D,NTDP,62.000,1.000,21.000,22.000,0.355,0.466,19.608,Plus/minus unavailable from retrieved source
+133,181,48,Cole Zurawski,Florida Panthers,F,OHL,63.000,24.000,22.000,46.000,0.730,0.463,8.397,Scoring totals matched across sources; plus/minus verified
+134,147,13,Florent Houle,Utah Mammoth,F,QMJHL,52.000,19.000,22.000,41.000,0.788,0.463,11.993,Scoring totals matched across sources; plus/minus verified
+135,83,-52,Adam Andersson,Minnesota Wild,F,U20 Nationell,30.000,3.000,14.000,17.000,0.567,0.450,18.762,Plus/minus unavailable from retrieved source
+136,27,-109,Maksim Sokolovskii,Philadelphia Flyers,D,OHL,44.000,2.000,6.000,8.000,0.182,0.447,24.685,Scoring totals matched across sources; plus/minus verified
+137,224,87,Tyler Deakos,Montréal Canadiens,F,USHL,19.000,7.000,10.000,17.000,0.895,0.439,3.850,Plus/minus unavailable from retrieved source
+138,106,-32,Jakub Floris,Nashville Predators,D,U20 SM-sarja,38.000,10.000,8.000,18.000,0.474,0.435,16.330,Plus/minus unavailable from retrieved source
+139,124,-15,Olivers Murnieks,Buffalo Sabres,F,QMJHL,31.000,7.000,13.000,20.000,0.645,0.434,14.426,Scoring totals matched across sources; plus/minus verified
+140,148,8,Luken Huff,Seattle Kraken,D,USHL,61.000,3.000,36.000,39.000,0.639,0.434,11.888,Plus/minus unavailable from retrieved source
+141,222,81,Quinn McKenzie,New Jersey Devils,F,OHL,65.000,21.000,30.000,51.000,0.785,0.433,4.061,Scoring totals matched across sources; plus/minus verified
+142,194,52,Alexander Ivanov,Chicago Blackhawks,D,VHL,36.000,0.000,3.000,3.000,0.083,0.426,7.022,Plus/minus unavailable from retrieved source
+143,175,32,Luka Arkko,Detroit Red Wings,F,U20 SM-sarja,42.000,11.000,14.000,25.000,0.595,0.425,9.032,Plus/minus unavailable from retrieved source
+144,164,20,Bode Laylin,Calgary Flames,D,USHL,55.000,11.000,27.000,38.000,0.691,0.420,10.195,Plus/minus unavailable from retrieved source
+145,211,66,Artyom Prima,Utah Mammoth,F,USHL,17.000,6.000,8.000,14.000,0.824,0.416,5.225,Plus/minus unavailable from retrieved source
+146,144,-2,Brian McFadden,Washington Capitals,D,USHS-Prep,29.000,2.000,15.000,17.000,0.586,0.411,12.311,Plus/minus unavailable from retrieved source
+147,192,45,Noah Kosick,Anaheim Ducks,F,WHL,69.000,16.000,38.000,54.000,0.783,0.411,7.234,Full league-season totals from JuniorPuck; may combine traded teams
+148,141,-7,Vladimír Dravecký,New York Islanders,D,OHL,58.000,9.000,19.000,28.000,0.483,0.404,12.628,Scoring totals matched across sources; plus/minus verified
+149,77,-72,Charlie Morrison,New York Rangers,D,QMJHL,41.000,4.000,9.000,13.000,0.317,0.394,19.397,Scoring totals matched across sources; plus/minus verified
+150,188,38,Dylan Dumont,Buffalo Sabres,F,QMJHL,62.000,28.000,16.000,44.000,0.710,0.393,7.657,Scoring totals matched across sources; plus/minus verified
+151,135,-16,Alexandre Taillefer,Winnipeg Jets,D,QMJHL,28.000,2.000,15.000,17.000,0.607,0.391,13.262,Scoring totals matched across sources; plus/minus verified
+152,42,-110,Tobias Trejbal,Calgary Flames,G,USHL,42.000,,,,,0.386,23.098,Goalie; skater scoring statistics not supplied
+153,168,15,Vilho Vanhatalo,Florida Panthers,F,U20 SM-sarja,38.000,10.000,9.000,19.000,0.500,0.386,9.772,Plus/minus unavailable from retrieved source
+154,208,54,Logan Stuart,Washington Capitals,F,NTDP,57.000,10.000,20.000,30.000,0.526,0.383,5.542,Plus/minus unavailable from retrieved source
+155,209,54,Tobias Krestan,Los Angeles Kings,F,U20 Nationell,21.000,8.000,10.000,18.000,0.857,0.382,5.436,Plus/minus unavailable from retrieved source
+156,107,-49,Landon Nycz,St. Louis Blues,D,NCAA,35.000,1.000,2.000,3.000,0.086,0.379,16.224,Plus/minus unavailable from retrieved source
+157,112,-45,Kayden Lemire,Minnesota Wild,F,WHL,68.000,9.000,20.000,29.000,0.426,0.378,15.695,Scoring totals matched across sources; plus/minus verified
+158,189,31,Parker Trottier,Montréal Canadiens,F,NTDP,61.000,11.000,16.000,27.000,0.443,0.371,7.551,Plus/minus unavailable from retrieved source
+159,166,7,Ola Palme,Seattle Kraken,D,U20 Nationell,20.000,5.000,9.000,14.000,0.700,0.369,9.984,Plus/minus unavailable from retrieved source
+160,56,-104,Yuri Ivanov,Boston Bruins,G,MHL,17.000,,,,,0.365,21.618,Goalie; skater scoring statistics not supplied
+161,98,-63,Jonas Kemps,Florida Panthers,D,USHL,57.000,2.000,7.000,9.000,0.158,0.363,17.176,Plus/minus unavailable from retrieved source
+162,180,18,Caden Harvey,Edmonton Oilers,F,OHL,68.000,11.000,23.000,34.000,0.500,0.357,8.503,Scoring totals matched across sources; plus/minus verified
+163,133,-30,Andrew Robinson,Edmonton Oilers,D,OHL,63.000,9.000,15.000,24.000,0.381,0.357,13.474,Scoring totals matched across sources; plus/minus verified
+164,62,-102,Martin Psohlavec,Philadelphia Flyers,G,Czechia U20,42.000,,,,,0.355,20.983,Goalie; skater scoring statistics not supplied
+165,109,-56,Lincoln Kuehne,New York Islanders,D,NCAA,30.000,1.000,1.000,2.000,0.067,0.354,16.012,Plus/minus unavailable from retrieved source
+166,63,-103,No selection was made,Vegas Golden Knights,,,,,,,,0.354,20.877,Plus/minus unavailable from retrieved source
+167,153,-14,Giorgos Pantelas,Los Angeles Kings,D,WHL,68.000,6.000,31.000,37.000,0.544,0.353,11.359,Scoring totals matched across sources; plus/minus verified
+168,140,-28,Cole Tuminaro,Colorado Avalanche,D,USHL,54.000,5.000,11.000,16.000,0.296,0.353,12.734,Plus/minus unavailable from retrieved source
+169,67,-102,Danai Shaiikov,New York Rangers,G,QMJHL,50.000,,,,,0.348,20.454,Goalie; skater scoring statistics not supplied
+170,161,-9,Yaroslav Fedoseyev,Toronto Maple Leafs,D,MHL,24.000,2.000,11.000,13.000,0.542,0.346,10.513,Plus/minus unavailable from retrieved source
+171,70,-101,Dmitri Borichev,Nashville Predators,G,MHL,24.000,,,,,0.343,20.137,Goalie; skater scoring statistics not supplied
+172,71,-101,Samuel Hrenak,Winnipeg Jets,G,USHL,9.000,,,,,0.341,20.031,Goalie; skater scoring statistics not supplied
+173,169,-4,Brody Pepoy,Toronto Maple Leafs,F,OHL,67.000,16.000,13.000,29.000,0.433,0.340,9.667,Scoring totals matched across sources; plus/minus verified
+174,179,5,Benjamin Cossette-Ayotte,Nashville Predators,D,QMJHL,62.000,4.000,34.000,38.000,0.613,0.336,8.609,Scoring totals matched across sources; plus/minus verified
+175,78,-97,Dmitri Ivchenko,Vancouver Canucks,G,MHL,19.000,,,,,0.331,19.291,Goalie; skater scoring statistics not supplied
+176,79,-97,Michal Orsulak,Detroit Red Wings,G,WHL,36.000,,,,,0.329,19.185,Goalie; skater scoring statistics not supplied
+177,203,26,Colin Fitzgerald,St. Louis Blues,F,OHL,63.000,15.000,18.000,33.000,0.524,0.327,6.071,Full league-season totals from JuniorPuck; may combine traded teams
+178,139,-39,Nick Bogas,St. Louis Blues,D,NTDP,37.000,2.000,2.000,4.000,0.108,0.325,12.839,Plus/minus unavailable from retrieved source
+179,95,-84,Sean Burick,Vegas Golden Knights,D,WHL,50.000,0.000,4.000,4.000,0.080,0.321,17.493,Scoring totals matched across sources; plus/minus verified
+180,85,-95,Juuso Ainasto,Toronto Maple Leafs,G,U20 SM-sarja,14.000,,,,,0.320,18.551,Goalie; skater scoring statistics not supplied
+181,159,-22,Will McLaughlin,Vegas Golden Knights,D,WHL,68.000,9.000,21.000,30.000,0.441,0.317,10.724,Scoring totals matched across sources; plus/minus verified
+182,89,-93,Yegor Rybkin,Los Angeles Kings,G,MHL,11.000,,,,,0.313,18.127,Goalie; skater scoring statistics not supplied
+183,146,-37,Eric Frossard,Anaheim Ducks,D,OHL,51.000,5.000,9.000,14.000,0.275,0.297,12.099,Scoring totals matched across sources; plus/minus verified
+184,198,14,Rylan Singh,Seattle Kraken,D,OHL,52.000,4.000,19.000,23.000,0.442,0.293,6.599,Scoring totals matched across sources; plus/minus verified
+185,174,-11,Jake Gustafson,San Jose Sharks,F,WHL,68.000,13.000,12.000,25.000,0.368,0.286,9.138,Scoring totals matched across sources; plus/minus verified
+186,130,-56,Theodor Knights,Utah Mammoth,D,U20 Nationell,24.000,0.000,2.000,2.000,0.083,0.284,13.791,Plus/minus unavailable from retrieved source
+187,110,-77,Elliot Lennon,Ottawa Senators,G,USHS-Prep,26.000,,,,,0.281,15.906,Goalie; skater scoring statistics not supplied
+188,114,-74,Patriks Plumins,Toronto Maple Leafs,G,Latvia,16.000,,,,,0.275,15.483,Goalie; skater scoring statistics not supplied
+189,115,-74,Carl Axelsson,Utah Mammoth,G,USHL,44.000,,,,,0.273,15.378,Goalie; skater scoring statistics not supplied
+190,200,10,William Sörbrand,Chicago Blackhawks,F,SHL,5.000,0.000,0.000,0.000,0.000,0.268,6.388,Plus/minus unavailable from retrieved source
+191,216,25,Cullen McCrate,Boston Bruins,D,USHL,61.000,10.000,20.000,30.000,0.492,0.268,4.696,Plus/minus unavailable from retrieved source
+192,162,-30,Andre Mondoux,New York Rangers,D,OHL,66.000,6.000,12.000,18.000,0.273,0.267,10.407,Scoring totals matched across sources; plus/minus verified
+193,190,-3,Wesley Royston,Montréal Canadiens,F,OHL,59.000,12.000,7.000,19.000,0.322,0.265,7.446,Full league-season totals from JuniorPuck; may combine traded teams
+194,120,-74,Marek Sklenička,Philadelphia Flyers,G,WHL,42.000,,,,,0.265,14.849,Goalie; skater scoring statistics not supplied
+195,172,-23,Luke Wilfley,New Jersey Devils,F,WHL,66.000,9.000,6.000,15.000,0.227,0.264,9.349,Scoring totals matched across sources; plus/minus verified
+196,213,17,Max Laatikainen,Philadelphia Flyers,D,U20 SM-sarja,22.000,3.000,8.000,11.000,0.500,0.264,5.013,Plus/minus unavailable from retrieved source
+197,151,-46,Harris Pangretitsch,Ottawa Senators,D,OHL,67.000,2.000,12.000,14.000,0.209,0.263,11.570,Scoring totals matched across sources; plus/minus verified
+198,123,-75,Vladimir Proskurin,St. Louis Blues,G,MHL,41.000,,,,,0.261,14.532,Goalie; skater scoring statistics not supplied
+199,125,-74,Ryder Fetterolf,Carolina Hurricanes,G,OHL,41.000,,,,,0.258,14.320,Goalie; skater scoring statistics not supplied
+200,183,-17,Alexander Grunin,Ottawa Senators,D,MHL,44.000,6.000,9.000,15.000,0.341,0.257,8.186,Plus/minus unavailable from retrieved source
+201,126,-75,Tobias Tvrznik,Colorado Avalanche,G,WHL,39.000,,,,,0.256,14.214,Goalie; skater scoring statistics not supplied
+202,127,-75,Brady Knowling,San Jose Sharks,G,NTDP,33.000,,,,,0.254,14.109,Goalie; skater scoring statistics not supplied
+203,184,-19,Samuel Eriksson,Vancouver Canucks,D,U20 Nationell,32.000,3.000,3.000,6.000,0.188,0.245,8.080,Plus/minus unavailable from retrieved source
+204,214,10,Ondřej Ruml,Colorado Avalanche,D,OHL,66.000,10.000,18.000,28.000,0.424,0.244,4.907,Scoring totals matched across sources; plus/minus verified
+205,137,-68,Filip Ruzicka,Minnesota Wild,G,WHL,42.000,,,,,0.239,13.051,Goalie; skater scoring statistics not supplied
+206,142,-64,Parker Snell,Columbus Blue Jackets,G,WHL,33.000,,,,,0.231,12.522,Goalie; skater scoring statistics not supplied
+207,149,-58,Daniil Rusakovich,New Jersey Devils,G,MHL,20.000,,,,,0.220,11.782,Goalie; skater scoring statistics not supplied
+208,160,-48,Matvei Nikonovich,Pittsburgh Penguins,G,MHL,38.000,,,,,0.203,10.618,Goalie; skater scoring statistics not supplied
+209,210,1,Jimmy Rieber,Anaheim Ducks,D,USHL,60.000,2.000,9.000,11.000,0.183,0.200,5.330,Plus/minus unavailable from retrieved source
+210,165,-45,Zachary Jovanovski,Carolina Hurricanes,G,OHL,52.000,,,,,0.196,10.090,Goalie; skater scoring statistics not supplied
+211,218,7,Max Vilén,Tampa Bay Lightning,D,QMJHL,54.000,3.000,24.000,27.000,0.500,0.194,4.484,Full league-season totals from JuniorPuck; may combine traded teams
+212,170,-42,Roberto Henriquez,Boston Bruins,G,USHL,37.000,,,,,0.188,9.561,Goalie; skater scoring statistics not supplied
+213,223,10,Lucas Ambrosio,Los Angeles Kings,D,OHL,64.000,1.000,19.000,20.000,0.312,0.186,3.955,Scoring totals matched across sources; plus/minus verified
+214,199,-15,Noa Ta'amu,Winnipeg Jets,D,WHL,62.000,3.000,9.000,12.000,0.194,0.181,6.494,Scoring totals matched across sources; plus/minus verified
+215,178,-37,Gleb Peshkov,Anaheim Ducks,G,MHL,47.000,,,,,0.175,8.715,Goalie; skater scoring statistics not supplied
+216,186,-30,Stepan Shurygin,Tampa Bay Lightning,G,OHL,59.000,,,,,0.163,7.869,Goalie; skater scoring statistics not supplied
+217,187,-30,Anton Emil Wilde Larsen,Dallas Stars,G,Denmark,13.000,,,,,0.161,7.763,Goalie; skater scoring statistics not supplied
+218,191,-27,Matthew Minchak,Vegas Golden Knights,G,OHL,30.000,,,,,0.155,7.340,Goalie; skater scoring statistics not supplied
+219,201,-18,Alexander Karmanov,San Jose Sharks,D,OHL,20.000,0.000,2.000,2.000,0.100,0.153,6.282,Scoring totals matched across sources; plus/minus verified
+220,221,1,Jean-Samuel Daigneault,Montréal Canadiens,D,USHL,47.000,0.000,5.000,5.000,0.106,0.136,4.167,Plus/minus unavailable from retrieved source
+221,212,-9,Ryan Cameron,Edmonton Oilers,G,USHL,40.000,,,,,0.123,5.119,Goalie; skater scoring statistics not supplied
+222,215,-7,Alexandre Raymond,Colorado Avalanche,G,QMJHL,18.000,,,,,0.118,4.801,Goalie; skater scoring statistics not supplied
+223,217,-6,Louis-Antoine Denault,Florida Panthers,G,QMJHL,25.000,,,,,0.115,4.590,Goalie; skater scoring statistics not supplied
+224,220,-4,John Parsons,Winnipeg Jets,G,NCAA,19.000,,,,,0.110,4.273,Goalie; skater scoring statistics not supplied
